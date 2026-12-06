@@ -1,0 +1,29 @@
+{
+  "profile": {"desired_job": "전기 직무 (공기업)", "industry": "에너지·공공", "target_company": "한빛전력공사",
+              "apply_type": "신입", "education": "전기공학과 4학년 재학", "goal": "전력 공기업 전기직 신입 채용 준비"},
+  "skills": {"tools": "AutoCAD, PLC 기초, Excel", "languages": "", "certificates": "전기산업기사, 한국사능력검정시험 2급",
+             "education_courses": "전기안전 실무 교육 수료", "foreign_languages": "TOEIC 780", "others": "", "preferential": ""},
+  "experiences": [
+    {"title": "수변전 설비 캡스톤 프로젝트", "exp_type": "프로젝트", "period": "2025.03 ~ 2025.11",
+     "description": "4인 팀으로 수변전 설비 모형을 제작하고 보호계전기 동작을 시험했습니다.",
+     "role": "보호계전 시험 담당, 시험 결과 보고서 작성",
+     "skills": "전기설비, 보호계전기, AutoCAD",
+     "problem_solving": "시험 중 계전기가 오동작해 결선도를 다시 점검했고, 배선 오류를 찾아 수정했습니다.",
+     "results": "학과 캡스톤 경진대회 우수상", "highlights": "안전 수칙 점검표를 만들어 매 시험 전 팀원과 함께 확인했습니다."},
+    {"title": "교내 전력 사용량 분석 과제", "exp_type": "교육 및 실습", "period": "2024.09 ~ 2024.12",
+     "description": "교내 건물의 시간대별 전력 사용 데이터를 Excel로 분석했습니다.",
+     "role": "데이터 정리 및 시각화", "skills": "Excel, 데이터 분석",
+     "problem_solving": "시간대별 사용량 피크를 찾아 냉방 운영 시간 조정을 제안했습니다.",
+     "results": "", "highlights": ""},
+    {"title": "지역 복지관 디지털 교육 봉사", "exp_type": "기타 활동", "period": "2024.03 ~ 2024.08",
+     "description": "어르신 대상 스마트폰 사용법 교육 봉사에 참여했습니다.",
+     "role": "교육 보조", "skills": "설명, 소통",
+     "problem_solving": "같은 질문이 반복되어 그림으로 된 안내지를 만들어 나눠 드렸습니다.",
+     "results": "", "highlights": ""},
+    {"title": "편의점 야간 아르바이트", "exp_type": "기타 활동", "period": "2023.06 ~ 2024.02",
+     "description": "야간 편의점에서 계산, 재고 관리, 마감 정산을 담당했습니다.",
+     "role": "야간 매장 운영, 마감 정산", "skills": "고객 응대, 재고 관리",
+     "problem_solving": "유통기한 점검이 누락되는 문제가 있어 진열 순서 점검표를 만들었습니다.",
+     "results": "점장님 요청으로 점검표가 매장 표준으로 쓰이게 되었습니다.", "highlights": ""}
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "profile": {
+    "desired_job": "백엔드 개발",
+    "industry": "IT·물류",
+    "target_company": "한빛데이터",
+    "apply_type": "신입",
+    "education": "컴퓨터공학과 4학년 재학",
+    "goal": "데이터 기반 서비스 백엔드 개발자로 취업"
+  },
+  "skills": {
+    "tools": "Git, Docker, VS Code",
+    "languages": "Python, Java, SQL",
+    "certificates": "정보처리기사",
+    "education_courses": "",
+    "foreign_languages": "TOEIC 820",
+    "others": ""
+  },
+  "experiences": [
+    {
+      "title": "캠퍼스 중고거래 웹 서비스",
+      "exp_type": "프로젝트",
+      "period": "2025.03 ~ 2025.06",
+      "description": "학생 대상 중고거래 웹 서비스를 4인 팀으로 개발했습니다.",
+      "role": "백엔드 담당, FastAPI로 REST API 설계 및 구현",
+      "skills": "Python, FastAPI, PostgreSQL, Git",
+      "problem_solving": "게시글 목록 조회가 느려 PostgreSQL 인덱스를 추가하고 N+1 쿼리를 수정했습니다.",
+      "results": "목록 조회 응답 시간을 약 1.2초에서 0.3초로 단축했습니다.",
+      "highlights": "GitHub Pull Request 기반 코드 리뷰로 협업했습니다."
+    },
+    {
+      "title": "교내 데이터 분석 경진대회",
+      "exp_type": "공모전",
+      "period": "2024.09 ~ 2024.11",
+      "description": "공공 교통 데이터로 버스 혼잡도를 분석했습니다.",
+      "role": "데이터 전처리 및 시각화",
+      "skills": "Python, Pandas, Matplotlib",
+      "problem_solving": "결측치가 많은 구간을 시간대별 평균으로 보간했습니다.",
+      "results": "장려상 수상",
+      "highlights": ""
+    },
+    {
+      "title": "프로그래밍 동아리 운영진",
+      "exp_type": "동아리",
+      "period": "2024.03 ~ 2025.02",
+      "description": "신입 부원 대상 Python 스터디를 기획하고 운영했습니다.",
+      "role": "스터디 리더",
+      "skills": "Python, 발표, 커뮤니케이션",
+      "problem_solving": "참여율이 떨어져 주차별 미니 과제를 도입했습니다.",
+      "results": "스터디 수료율이 높아졌습니다.",
+      "highlights": ""
+    },
+    {
+      "title": "카페 아르바이트",
+      "exp_type": "기타 활동",
+      "period": "2023.07 ~ 2024.02",
+      "description": "주말 카페에서 주문 응대와 매장 운영을 담당했습니다.",
+      "role": "주문 응대, 마감 정산, 신규 아르바이트생 교육",
+      "skills": "고객 응대, POS 사용",
+      "problem_solving": "주말 피크 시간에 주문이 밀려 음료 제조 순서를 메뉴별로 묶는 방식을 제안하고 도입했습니다.",
+      "results": "점장님께 신규 직원 교육을 맡게 되었습니다.",
+      "highlights": ""
+    }
+  ]
+}
